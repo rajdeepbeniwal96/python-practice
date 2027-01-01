@@ -37,3 +37,10 @@ print("Correct answer!") if result == 3 else print("Wrong answer!")
 #Way 2
 ans = "Correct answer!" if result == 3 else "Wrong answer!" 
 print(ans)
+
+#Format 3 :- Clever IF / Ternary operator
+
+print()
+age = int(input("Enter your age: "))
+vote = ("You are eligible to vote.", "No, you are not eligible to vote.") [age<18]
+print(vote)
