@@ -24,9 +24,24 @@ else:
     print("You are lying.")
 
 
+#NESTED IF-ELIF-ELSE
+
+age = int(input("Enter your age: "))
+
+if(age>=18):
+    if(age>=70):
+        print("You are too old, go to sleep.")
+    else:
+        print("Good Luck for your driving.")
+elif(age>=16 and age<18):
+    print("Congratulations!! You will get to drive soon.")
+
+else:
+    print("Watch TV!")
+
+
 #Format 2 :- Single line IF / Ternary operator
 
-print()
 print()
 print("What is 1+2?")
 result = int(input("Enter your answer: "))
@@ -42,5 +57,6 @@ print(ans)
 
 print()
 age = int(input("Enter your age: "))
-vote = ("You are eligible to vote.", "No, you are not eligible to vote.") [age<18]
+vote = ("Not again, all good for u","TV is on, go there.") [age<18]
 print(vote)
+
